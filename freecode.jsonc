@@ -1,0 +1,52 @@
+{
+  "template": {
+    "slug": "record-store",
+    "title": "Loop Room",
+    "kind": "Vinyl record store website",
+    "description": "Build a record shop with illustrated sleeves, genre filters and a bag that turns into an email pickup request.",
+    "overview": {
+      "about": "Set up a storefront for a small collection or a local shop. Edit the catalog in shop.js to replace the sample artists, prices and original sleeve designs. Pick a new palette and set the shop email before sharing.",
+      "includes": [
+        "Generated SVG sleeve artwork",
+        "Genre filters and price sorting",
+        "Quantity controls and email pickup requests"
+      ]
+    },
+    "tags": [
+      "Websites",
+      "Ecommerce",
+      "Small business"
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "Loop Room cover"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Loop Room on desktop",
+        "dimensions": {
+          "width": 1280,
+          "height": 850
+        }
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Loop Room on mobile",
+        "dimensions": {
+          "width": 390,
+          "height": 844
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does the bag take payments?",
+        "answer": "The bag calculates a total and prepares a request in the customer’s email app. The shop confirms availability and takes payment separately."
+      }
+    ]
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}

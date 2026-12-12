@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Loop Room · Independent records</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="shop.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong><i></i>Loop Room</strong><span>Independent records / Oakland, CA</span
+      ><button id="bag">Bag (<span id="count">0</span>)</button>
+    </header>
+    <main>
+      <section class="banner">
+        <h1>Fresh wax.</h1>
+        <p>Small runs, big sound.<br />Reserve online, pay in store.</p>
+        <b aria-hidden="true">✺</b>
+      </section>
+      <div class="toolbar">
+        <nav aria-label="Filter records"></nav>
+        <select id="sort" aria-label="Sort albums">
+          <option value="new">New arrivals</option>
+          <option value="price">Lowest price</option>
+          <option value="name">Artist A – Z</option>
+        </select>
+      </div>
+      <section id="records" aria-label="Albums"></section>
+    </main>
+    <dialog aria-labelledby="title">
+      <form method="dialog"><button aria-label="Close bag">×</button></form>
+      <h2 id="title">Your bag</h2>
+      <div id="items"></div>
+      <h3 id="total"></h3>
+      <div id="checkout">
+        <p>
+          Email the shop to request a hold. Wait for confirmation before picking up and paying in
+          store.
+        </p>
+        <a id="email">Draft email ↗</a>
+      </div>
+    </dialog>
+  </body>
+</html>
